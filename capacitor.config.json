@@ -1,0 +1,30 @@
+{
+  "appId": "com.text.voice.app",
+  "appName": "Dr Kathe",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 3000,
+      "launchAutoHide": false,
+      "backgroundColor": "#0A0A0A",
+      "androidSplashResourceName": "splash",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false,
+      "splashFullScreen": true,
+      "splashImmersive": true
+    },
+    "GoogleAuth": {
+      "scopes": [
+        "profile",
+        "email"
+      ],
+      "serverClientId": "640078566704-rgvkkfilteg23ihnecfu1f95i24i4cck.apps.googleusercontent.com"
+    }
+  },
+  "server": {
+    "allowNavigation": [
+      "sudex-dr-kathe.onrender.com"
+    ],
+    "cleartext": true
+  }
+}
